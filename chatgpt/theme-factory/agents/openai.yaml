@@ -1,0 +1,5 @@
+interface:
+  display_name: "Fábrica de temas"
+  short_description: "10 temas profesionales listos o crea uno personalizado al instante"
+policy:
+  allow_implicit_invocation: true

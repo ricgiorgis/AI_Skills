@@ -1,0 +1,5 @@
+interface:
+  display_name: "Búsqueda de archivos"
+  short_description: "Búsqueda ultrarrápida de texto (ripgrep) y estructura (ast-grep)"
+policy:
+  allow_implicit_invocation: true

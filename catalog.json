@@ -395,6 +395,31 @@
       "category": "Diseño y frontend",
       "display": "Hypit",
       "short": "Clonar o crear videos cortos desde un reel de referencia o un brief"
+    },
+    "frontend-design": {
+      "category": "Diseño y frontend",
+      "display": "Diseño frontend",
+      "short": "Diseño intencional y distintivo, evita la cara genérica de IA"
+    },
+    "algorithmic-art": {
+      "category": "Diseño y frontend",
+      "display": "Arte algorítmico",
+      "short": "Arte generativo interactivo con p5.js y parámetros en tiempo real"
+    },
+    "canvas-design": {
+      "category": "Diseño y frontend",
+      "display": "Diseño en canvas",
+      "short": "Pósters, portadas e infografías con filosofía de diseño"
+    },
+    "theme-factory": {
+      "category": "Diseño y frontend",
+      "display": "Fábrica de temas",
+      "short": "10 temas profesionales listos o crea uno personalizado al instante"
+    },
+    "file-search": {
+      "category": "Desarrollo",
+      "display": "Búsqueda de archivos",
+      "short": "Búsqueda ultrarrápida de texto (ripgrep) y estructura (ast-grep)"
     }
   }
 }

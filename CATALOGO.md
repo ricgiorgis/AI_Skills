@@ -23,13 +23,14 @@ Generado por `scripts/build_chatgpt.py` desde `catalog.json`. No se edita a mano
 | [`powershell-knowledge`](skills/powershell-knowledge/SKILL.md) | Scripts, módulos y automatización en Windows |
 | [`sql-expert`](skills/sql-expert/SKILL.md) | T-SQL: consultas, optimización, índices y procedimientos |
 
-## Desarrollo (12)
+## Desarrollo (13)
 
 | Skill | Para qué |
 |---|---|
 | [`architecture-design`](skills/architecture-design/SKILL.md) | Diseñar o evaluar arquitectura de sistemas |
 | [`code-review`](skills/code-review/SKILL.md) | Revisar código y pull requests |
 | [`executing-plans`](skills/executing-plans/SKILL.md) | Ejecutar un plan escrito con puntos de revisión |
+| [`file-search`](skills/file-search/SKILL.md) | Búsqueda ultrarrápida de texto (ripgrep) y estructura (ast-grep) |
 | [`finishing-a-development-branch`](skills/finishing-a-development-branch/SKILL.md) | Decidir cómo integrar trabajo terminado |
 | [`karpathy-guidelines`](skills/karpathy-guidelines/SKILL.md) | Reglas para evitar errores comunes de LLM al programar |
 | [`receiving-code-review`](skills/receiving-code-review/SKILL.md) | Evaluar feedback de revisión con rigor antes de aplicarlo |
@@ -53,10 +54,11 @@ Generado por `scripts/build_chatgpt.py` desde `catalog.json`. No se edita a mano
 | [`securing-agentic-ai-tool-invocation`](skills/securing-agentic-ai-tool-invocation/SKILL.md) | Allowlist, mínimo privilegio, aprobación humana y bitácora en agentes con efectos reales |
 | [`testing-api-security-with-owasp-top-10`](skills/testing-api-security-with-owasp-top-10/SKILL.md) | Prueba endpoints REST/GraphQL contra el OWASP API Security Top 10 antes de producción |
 
-## Diseño y frontend (19)
+## Diseño y frontend (23)
 
 | Skill | Para qué |
 |---|---|
+| [`algorithmic-art`](skills/algorithmic-art/SKILL.md) | Arte generativo interactivo con p5.js y parámetros en tiempo real |
 | [`animate`](skills/animate/SKILL.md) | Construir una animación decidiendo en el orden correcto |
 | [`animate-expo`](skills/animate-expo/SKILL.md) | Animaciones en React Native y Expo |
 | [`animation-vocabulary`](skills/animation-vocabulary/SKILL.md) | De una descripción vaga al término exacto de motion |
@@ -64,16 +66,19 @@ Generado por `scripts/build_chatgpt.py` desde `catalog.json`. No se edita a mano
 | [`ask-sonner`](skills/ask-sonner/SKILL.md) | Toasts en React con Sonner |
 | [`banner-design`](skills/banner-design/SKILL.md) | Banners para redes, anuncios, web e impresión |
 | [`brand`](skills/brand/SKILL.md) | Voz, identidad visual y consistencia de marca |
+| [`canvas-design`](skills/canvas-design/SKILL.md) | Pósters, portadas e infografías con filosofía de diseño |
 | [`design`](skills/design/SKILL.md) | Identidad de marca, tokens, logos y material corporativo |
 | [`design-system`](skills/design-system/SKILL.md) | Tokens en tres capas, componentes y escalas |
 | [`emil-design-eng`](skills/emil-design-eng/SKILL.md) | Pulido de UI y decisiones de animación estilo Emil Kowalski |
 | [`find-animation-opportunities`](skills/find-animation-opportunities/SKILL.md) | Dónde falta motion en una UI y dónde sobra |
+| [`frontend-design`](skills/frontend-design/SKILL.md) | Diseño intencional y distintivo, evita la cara genérica de IA |
 | [`hypit`](skills/hypit/SKILL.md) | Clonar o crear videos cortos desde un reel de referencia o un brief |
 | [`improve-animations`](skills/improve-animations/SKILL.md) | Auditoría priorizada del código de animación |
 | [`pick-ui-library`](skills/pick-ui-library/SKILL.md) | Librería frontend recomendada según la tarea |
 | [`prototype`](skills/prototype/SKILL.md) | Varias versiones de una pieza de UI para comparar en vivo (solo si se invoca) |
 | [`review-animations`](skills/review-animations/SKILL.md) | Revisión exigente de código de motion |
 | [`slides`](skills/slides/SKILL.md) | Presentaciones HTML con Chart.js y design tokens |
+| [`theme-factory`](skills/theme-factory/SKILL.md) | 10 temas profesionales listos o crea uno personalizado al instante |
 | [`ui-styling`](skills/ui-styling/SKILL.md) | Interfaces con shadcn/ui y Tailwind |
 | [`web-artifacts-builder`](skills/web-artifacts-builder/SKILL.md) | Artifacts HTML complejos con React, Tailwind y shadcn/ui |
 
@@ -119,4 +124,4 @@ Generado por `scripts/build_chatgpt.py` desde `catalog.json`. No se edita a mano
 |---|---|
 | [`deep-research`](skills/deep-research/SKILL.md) | Investigación multi-fuente con informe citado |
 
-Total: 77 skills.
+Total: 82 skills.

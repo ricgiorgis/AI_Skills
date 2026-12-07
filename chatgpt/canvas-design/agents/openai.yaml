@@ -1,0 +1,5 @@
+interface:
+  display_name: "Diseño en canvas"
+  short_description: "Pósters, portadas e infografías con filosofía de diseño"
+policy:
+  allow_implicit_invocation: true

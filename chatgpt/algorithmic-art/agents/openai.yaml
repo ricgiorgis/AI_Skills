@@ -1,0 +1,5 @@
+interface:
+  display_name: "Arte algorítmico"
+  short_description: "Arte generativo interactivo con p5.js y parámetros en tiempo real"
+policy:
+  allow_implicit_invocation: true

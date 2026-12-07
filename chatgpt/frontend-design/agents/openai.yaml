@@ -1,0 +1,5 @@
+interface:
+  display_name: "Diseño frontend"
+  short_description: "Diseño intencional y distintivo, evita la cara genérica de IA"
+policy:
+  allow_implicit_invocation: true

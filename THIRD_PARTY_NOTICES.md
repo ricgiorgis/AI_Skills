@@ -7,7 +7,7 @@ Las skills que no aparecen aquí son propias y van bajo la licencia MIT del repo
 ## Apache License 2.0 (con su LICENSE dentro de la carpeta)
 
 **Anthropic** — [anthropics/skills](https://github.com/anthropics/skills)
-internal-comms, skill-creator, web-artifacts-builder
+internal-comms, skill-creator, web-artifacts-builder, frontend-design, algorithmic-art, canvas-design, theme-factory
 
 **mukul975** — [Anthropic-Cybersecurity-Skills](https://github.com/mukul975/Anthropic-Cybersecurity-Skills) (proyecto comunitario, no de Anthropic)
 auditing-mcp-servers-for-tool-poisoning, detecting-indirect-prompt-injection, detecting-malicious-npm-packages, detecting-typosquatting-packages-in-npm-pypi, implementing-api-key-security-controls, implementing-secret-scanning-with-gitleaks, securing-agentic-ai-tool-invocation, testing-api-security-with-owasp-top-10
@@ -18,6 +18,8 @@ auditing-mcp-servers-for-tool-poisoning, detecting-indirect-prompt-injection, de
 hypit. Se puede usar, modificar y publicar sin fines comerciales; no se puede revender ni ofrecer como servicio multi-tenant sin licencia comercial de Hypit.AI.
 
 ## MIT
+**massgen** — [massgen/MassGen](https://github.com/massgen/MassGen)
+file-search
 
 **Emil Kowalski** — [emilkowalski/skills](https://github.com/emilkowalski/skills), Copyright (c) Emil Kowalski
 animate, animate-expo, animation-vocabulary, apple-design, ask-sonner, emil-design-eng, find-animation-opportunities, improve-animations, pick-ui-library, prototype, review-animations
