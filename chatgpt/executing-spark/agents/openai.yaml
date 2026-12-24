@@ -1,0 +1,5 @@
+interface:
+  display_name: "Spark en Fabric"
+  short_description: "Correr Python o PySpark en Fabric sin crear notebook"
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,5 @@
+interface:
+  display_name: "Crear reporte Power BI"
+  short_description: "Reporte completo desde cero con pbir CLI"
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,5 @@
+interface:
+  display_name: "Magpie"
+  short_description: "Agrupa todos tus planes de IA para que cualquier agente los use y haga failover"
+policy:
+  allow_implicit_invocation: true

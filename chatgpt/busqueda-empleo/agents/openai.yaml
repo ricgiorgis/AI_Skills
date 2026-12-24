@@ -1,0 +1,5 @@
+interface:
+  display_name: "Búsqueda de empleo"
+  short_description: "Buscar, rankear, aplicar con revisor, entrevistas y consultorías"
+policy:
+  allow_implicit_invocation: true

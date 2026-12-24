@@ -1,0 +1,5 @@
+interface:
+  display_name: "Recetas de cocina"
+  short_description: "Recetas saladas, comidas caseras, crepas, menús y adaptación de porciones"
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,5 @@
+interface:
+  display_name: "TMDL"
+  short_description: "Edición directa de TMDL y conversión desde BIM"
+policy:
+  allow_implicit_invocation: true

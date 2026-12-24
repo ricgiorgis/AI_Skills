@@ -1,0 +1,5 @@
+interface:
+  display_name: "Claude-BugHunter"
+  short_description: "Skills de bug bounty autorizadas basadas en 681 reportes reales"
+policy:
+  allow_implicit_invocation: true

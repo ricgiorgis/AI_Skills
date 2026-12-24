@@ -1,0 +1,5 @@
+interface:
+  display_name: "DuckDB en Fabric"
+  short_description: "Consultar lakehouse y warehouse con DuckDB"
+policy:
+  allow_implicit_invocation: true

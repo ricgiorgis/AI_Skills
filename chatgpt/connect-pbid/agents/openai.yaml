@@ -1,0 +1,5 @@
+interface:
+  display_name: "Conectar a Power BI Desktop"
+  short_description: "TOM y ADOMD.NET vía PowerShell contra el modelo local"
+policy:
+  allow_implicit_invocation: true

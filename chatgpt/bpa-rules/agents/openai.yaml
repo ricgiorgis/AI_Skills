@@ -1,0 +1,5 @@
+interface:
+  display_name: "Reglas BPA"
+  short_description: "Reglas Best Practice Analyzer para modelos semánticos"
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,5 @@
+interface:
+  display_name: "Tabular Editor docs"
+  short_description: "Documentación y archivos de configuración de Tabular Editor"
+policy:
+  allow_implicit_invocation: true

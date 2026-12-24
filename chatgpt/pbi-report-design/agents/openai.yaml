@@ -1,0 +1,5 @@
+interface:
+  display_name: "Diseño de reportes"
+  short_description: "Canon de diseño: jerarquía, layout, color y KPIs"
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,5 @@
+interface:
+  display_name: "Sherlock"
+  short_description: "Busca un username en 400+ sitios (OSINT ético)"
+policy:
+  allow_implicit_invocation: true

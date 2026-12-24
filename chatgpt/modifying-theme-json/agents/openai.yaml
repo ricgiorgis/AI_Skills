@@ -1,0 +1,5 @@
+interface:
+  display_name: "Temas de reporte"
+  short_description: "Diseñar, auditar y validar themes de Power BI"
+policy:
+  allow_implicit_invocation: true

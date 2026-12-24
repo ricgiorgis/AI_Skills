@@ -1,0 +1,5 @@
+interface:
+  display_name: "Visuales SVG"
+  short_description: "SVG generado con medidas DAX para visuales en línea"
+policy:
+  allow_implicit_invocation: true

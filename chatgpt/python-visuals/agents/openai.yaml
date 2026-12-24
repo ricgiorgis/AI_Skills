@@ -1,0 +1,5 @@
+interface:
+  display_name: "Visuales en Python"
+  short_description: "Visuales matplotlib y seaborn dentro de PBIR"
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,5 @@
+interface:
+  display_name: "Guía de estudio de Miguel"
+  short_description: "Guías en PDF adaptadas al grado vigente, con clave verificada"
+policy:
+  allow_implicit_invocation: true

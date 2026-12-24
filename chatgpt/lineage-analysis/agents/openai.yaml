@@ -1,0 +1,5 @@
+interface:
+  display_name: "Linaje"
+  short_description: "Relaciones entre modelos semánticos y reportes en Fabric"
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,5 @@
+interface:
+  display_name: "pbir CLI"
+  short_description: "Operar reportes PBIR desde la línea de comandos"
+policy:
+  allow_implicit_invocation: true

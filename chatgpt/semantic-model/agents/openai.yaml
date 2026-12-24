@@ -1,0 +1,5 @@
+interface:
+  display_name: "Modelos semánticos"
+  short_description: "Construir, optimizar y auditar modelos semánticos"
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,5 @@
+interface:
+  display_name: "Revisión de reportes"
+  short_description: "Retroalimentación de calidad, uso y efectividad de reportes"
+policy:
+  allow_implicit_invocation: true

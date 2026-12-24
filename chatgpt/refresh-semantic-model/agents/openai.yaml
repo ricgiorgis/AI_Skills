@@ -1,0 +1,5 @@
+interface:
+  display_name: "Refresh de modelos"
+  short_description: "Refrescar, programar y diagnosticar modelos semánticos"
+policy:
+  allow_implicit_invocation: true

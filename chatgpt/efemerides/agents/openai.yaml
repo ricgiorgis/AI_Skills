@@ -1,0 +1,5 @@
+interface:
+  display_name: "Efemérides del día"
+  short_description: "Santoral, observancias, national days, budismo e historia de Guatemala"
+policy:
+  allow_implicit_invocation: true

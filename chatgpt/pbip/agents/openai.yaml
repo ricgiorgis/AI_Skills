@@ -1,0 +1,5 @@
+interface:
+  display_name: "Proyectos PBIP"
+  short_description: "Estructura PBIP, reportes thick/thin, renombres y validación"
+policy:
+  allow_implicit_invocation: true

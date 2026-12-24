@@ -1,0 +1,5 @@
+interface:
+  display_name: "Visuales en R"
+  short_description: "Visuales ggplot2 dentro de PBIR"
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,5 @@
+interface:
+  display_name: "OpenMausBot"
+  short_description: "Equipo de bots de IA (Claude/Codex/Grok) en una app de chat local"
+policy:
+  allow_implicit_invocation: true

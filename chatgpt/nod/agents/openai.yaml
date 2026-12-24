@@ -1,0 +1,5 @@
+interface:
+  display_name: "Nod"
+  short_description: "Agente personal local de n8n: inbox, calendario, briefs y facturas"
+policy:
+  allow_implicit_invocation: true

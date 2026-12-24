@@ -1,0 +1,5 @@
+interface:
+  display_name: "Tabular Editor 2 CLI"
+  short_description: "Despliegue, scripts, BPA y CI/CD con TabularEditor.exe"
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,5 @@
+interface:
+  display_name: "Levantamiento de requisitos"
+  short_description: "Captura de requisitos antes de construir en Power BI"
+policy:
+  allow_implicit_invocation: true

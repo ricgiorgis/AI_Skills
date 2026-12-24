@@ -1,0 +1,5 @@
+interface:
+  display_name: "Formato PBIR"
+  short_description: "Referencia de esquemas JSON de PBIR"
+policy:
+  allow_implicit_invocation: true

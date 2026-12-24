@@ -1,0 +1,5 @@
+interface:
+  display_name: "Hamburguesas artesanales"
+  short_description: "Recetas de hamburguesas, blends, smash, salsas y organización de parrilla"
+policy:
+  allow_implicit_invocation: true

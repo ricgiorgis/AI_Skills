@@ -1,0 +1,5 @@
+interface:
+  display_name: "Reportes paginados"
+  short_description: "Crear, validar y publicar reportes RDL"
+policy:
+  allow_implicit_invocation: true

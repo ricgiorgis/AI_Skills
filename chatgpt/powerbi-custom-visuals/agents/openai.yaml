@@ -1,0 +1,5 @@
+interface:
+  display_name: "Visuales personalizados"
+  short_description: "Desarrollo de visuales .pbiviz"
+policy:
+  allow_implicit_invocation: true

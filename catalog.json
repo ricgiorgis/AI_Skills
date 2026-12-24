@@ -420,6 +420,216 @@
       "category": "Desarrollo",
       "display": "Búsqueda de archivos",
       "short": "Búsqueda ultrarrápida de texto (ripgrep) y estructura (ast-grep)"
+    },
+    "busqueda-empleo": {
+      "category": "Personal",
+      "display": "Búsqueda de empleo",
+      "short": "Buscar, rankear, aplicar con revisor, entrevistas y consultorías"
+    },
+    "efemerides": {
+      "category": "Personal",
+      "display": "Efemérides del día",
+      "short": "Santoral, observancias, national days, budismo e historia de Guatemala"
+    },
+    "guia-estudio-miguel": {
+      "category": "Personal",
+      "display": "Guía de estudio de Miguel",
+      "short": "Guías en PDF adaptadas al grado vigente, con clave verificada"
+    },
+    "audit-tenant-settings": {
+      "category": "Power BI y Fabric",
+      "display": "Auditoría de tenant",
+      "short": "Revisión de la configuración del tenant de Fabric y Power BI"
+    },
+    "bpa-rules": {
+      "category": "Power BI y Fabric",
+      "display": "Reglas BPA",
+      "short": "Reglas Best Practice Analyzer para modelos semánticos"
+    },
+    "connect-pbid": {
+      "category": "Power BI y Fabric",
+      "display": "Conectar a Power BI Desktop",
+      "short": "TOM y ADOMD.NET vía PowerShell contra el modelo local"
+    },
+    "create-pbi-report": {
+      "category": "Power BI y Fabric",
+      "display": "Crear reporte Power BI",
+      "short": "Reporte completo desde cero con pbir CLI"
+    },
+    "executing-spark": {
+      "category": "Power BI y Fabric",
+      "display": "Spark en Fabric",
+      "short": "Correr Python o PySpark en Fabric sin crear notebook"
+    },
+    "fabric-cli": {
+      "category": "Power BI y Fabric",
+      "display": "Fabric CLI",
+      "short": "Uso del CLI fab para workspaces, items y configuración"
+    },
+    "lineage-analysis": {
+      "category": "Power BI y Fabric",
+      "display": "Linaje",
+      "short": "Relaciones entre modelos semánticos y reportes en Fabric"
+    },
+    "modifying-theme-json": {
+      "category": "Power BI y Fabric",
+      "display": "Temas de reporte",
+      "short": "Diseñar, auditar y validar themes de Power BI"
+    },
+    "paginated-report": {
+      "category": "Power BI y Fabric",
+      "display": "Reportes paginados",
+      "short": "Crear, validar y publicar reportes RDL"
+    },
+    "pbi-report-builder": {
+      "category": "Power BI y Fabric",
+      "display": "Report builder IBCS",
+      "short": "Páginas y visuales PBIR con gráficos de varianza IBCS"
+    },
+    "pbi-report-design": {
+      "category": "Power BI y Fabric",
+      "display": "Diseño de reportes",
+      "short": "Canon de diseño: jerarquía, layout, color y KPIs"
+    },
+    "pbi-requirements-gathering": {
+      "category": "Power BI y Fabric",
+      "display": "Levantamiento de requisitos",
+      "short": "Captura de requisitos antes de construir en Power BI"
+    },
+    "pbip": {
+      "category": "Power BI y Fabric",
+      "display": "Proyectos PBIP",
+      "short": "Estructura PBIP, reportes thick/thin, renombres y validación"
+    },
+    "pbip-dependency-analyzer": {
+      "category": "Power BI y Fabric",
+      "display": "Dependencias PBIP",
+      "short": "Mapa de dependencias entre medidas, columnas y visuales"
+    },
+    "pbir-cli": {
+      "category": "Power BI y Fabric",
+      "display": "pbir CLI",
+      "short": "Operar reportes PBIR desde la línea de comandos"
+    },
+    "pbir-format": {
+      "category": "Power BI y Fabric",
+      "display": "Formato PBIR",
+      "short": "Referencia de esquemas JSON de PBIR"
+    },
+    "power-query": {
+      "category": "Power BI y Fabric",
+      "display": "Power Query",
+      "short": "Escribir, validar y probar código M"
+    },
+    "powerbi-custom-visuals": {
+      "category": "Power BI y Fabric",
+      "display": "Visuales personalizados",
+      "short": "Desarrollo de visuales .pbiviz"
+    },
+    "python-visuals": {
+      "category": "Power BI y Fabric",
+      "display": "Visuales en Python",
+      "short": "Visuales matplotlib y seaborn dentro de PBIR"
+    },
+    "r-visuals": {
+      "category": "Power BI y Fabric",
+      "display": "Visuales en R",
+      "short": "Visuales ggplot2 dentro de PBIR"
+    },
+    "refresh-semantic-model": {
+      "category": "Power BI y Fabric",
+      "display": "Refresh de modelos",
+      "short": "Refrescar, programar y diagnosticar modelos semánticos"
+    },
+    "review-report": {
+      "category": "Power BI y Fabric",
+      "display": "Revisión de reportes",
+      "short": "Retroalimentación de calidad, uso y efectividad de reportes"
+    },
+    "semantic-model": {
+      "category": "Power BI y Fabric",
+      "display": "Modelos semánticos",
+      "short": "Construir, optimizar y auditar modelos semánticos"
+    },
+    "svg-visuals": {
+      "category": "Power BI y Fabric",
+      "display": "Visuales SVG",
+      "short": "SVG generado con medidas DAX para visuales en línea"
+    },
+    "te-docs": {
+      "category": "Power BI y Fabric",
+      "display": "Tabular Editor docs",
+      "short": "Documentación y archivos de configuración de Tabular Editor"
+    },
+    "te2-cli": {
+      "category": "Power BI y Fabric",
+      "display": "Tabular Editor 2 CLI",
+      "short": "Despliegue, scripts, BPA y CI/CD con TabularEditor.exe"
+    },
+    "tmdl": {
+      "category": "Power BI y Fabric",
+      "display": "TMDL",
+      "short": "Edición directa de TMDL y conversión desde BIM"
+    },
+    "using-duckdb": {
+      "category": "Power BI y Fabric",
+      "display": "DuckDB en Fabric",
+      "short": "Consultar lakehouse y warehouse con DuckDB"
+    },
+    "improve-my-agent-setup": {
+      "category": "Desarrollo",
+      "display": "Mejorar setup de agentes",
+      "short": "Auditar skills, contexto, memoria, permisos y hábitos"
+    },
+    "nod": {
+      "category": "Desarrollo",
+      "display": "Nod",
+      "short": "Agente personal local de n8n: inbox, calendario, briefs y facturas"
+    },
+    "minimind": {
+      "category": "Desarrollo",
+      "display": "MiniMind",
+      "short": "Entrena un LLM de 64M desde cero en ~2 h en una GPU"
+    },
+    "cli-anything": {
+      "category": "Desarrollo",
+      "display": "CLI-Anything",
+      "short": "Convierte apps de escritorio en CLIs que los agentes pueden operar"
+    },
+    "openmausbot": {
+      "category": "Desarrollo",
+      "display": "OpenMausBot",
+      "short": "Equipo de bots de IA (Claude/Codex/Grok) en una app de chat local"
+    },
+    "claude-bughunter": {
+      "category": "Seguridad",
+      "display": "Claude-BugHunter",
+      "short": "Skills de bug bounty autorizadas basadas en 681 reportes reales"
+    },
+    "magpie": {
+      "category": "Desarrollo",
+      "display": "Magpie",
+      "short": "Agrupa todos tus planes de IA para que cualquier agente los use y haga failover"
+    },
+    "sherlock": {
+      "category": "Investigación",
+      "display": "Sherlock",
+      "short": "Busca un username en 400+ sitios (OSINT ético)"
+    },
+    "recetas-cocina": {
+      "category": "Personal",
+      "display": "Recetas de cocina",
+      "short": "Recetas saladas, comidas caseras, crepas, menús y adaptación de porciones"
+    },
+    "reposteria": {
+      "category": "Personal",
+      "display": "Repostería y panadería casera",
+      "short": "Pasteles, masas, pies, merengues, crepas dulces y gelatinas; escalado y diagnóstico"
+    },
+    "hamburguesas-artesanales": {
+      "category": "Personal",
+      "display": "Hamburguesas artesanales",
+      "short": "Recetas de hamburguesas, blends, smash, salsas y organización de parrilla"
     }
   }
 }

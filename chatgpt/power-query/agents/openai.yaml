@@ -1,0 +1,5 @@
+interface:
+  display_name: "Power Query"
+  short_description: "Escribir, validar y probar código M"
+policy:
+  allow_implicit_invocation: true

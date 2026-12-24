@@ -1,0 +1,5 @@
+interface:
+  display_name: "MiniMind"
+  short_description: "Entrena un LLM de 64M desde cero en ~2 h en una GPU"
+policy:
+  allow_implicit_invocation: true

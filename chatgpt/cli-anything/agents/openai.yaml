@@ -1,0 +1,5 @@
+interface:
+  display_name: "CLI-Anything"
+  short_description: "Convierte apps de escritorio en CLIs que los agentes pueden operar"
+policy:
+  allow_implicit_invocation: true

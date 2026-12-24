@@ -1,0 +1,5 @@
+interface:
+  display_name: "Mejorar setup de agentes"
+  short_description: "Auditar skills, contexto, memoria, permisos y hábitos"
+policy:
+  allow_implicit_invocation: true

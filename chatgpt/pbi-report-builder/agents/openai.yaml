@@ -1,0 +1,5 @@
+interface:
+  display_name: "Report builder IBCS"
+  short_description: "Páginas y visuales PBIR con gráficos de varianza IBCS"
+policy:
+  allow_implicit_invocation: true

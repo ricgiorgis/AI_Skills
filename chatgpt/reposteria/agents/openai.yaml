@@ -1,0 +1,5 @@
+interface:
+  display_name: "Repostería y panadería casera"
+  short_description: "Pasteles, masas, pies, merengues, crepas dulces y gelatinas; escalado y diagnóstico"
+policy:
+  allow_implicit_invocation: true

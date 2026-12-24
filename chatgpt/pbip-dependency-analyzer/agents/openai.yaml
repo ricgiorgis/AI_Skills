@@ -1,0 +1,5 @@
+interface:
+  display_name: "Dependencias PBIP"
+  short_description: "Mapa de dependencias entre medidas, columnas y visuales"
+policy:
+  allow_implicit_invocation: true

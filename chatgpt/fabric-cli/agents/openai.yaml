@@ -1,0 +1,5 @@
+interface:
+  display_name: "Fabric CLI"
+  short_description: "Uso del CLI fab para workspaces, items y configuración"
+policy:
+  allow_implicit_invocation: true

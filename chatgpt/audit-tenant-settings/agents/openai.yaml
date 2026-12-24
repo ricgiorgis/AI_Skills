@@ -1,0 +1,5 @@
+interface:
+  display_name: "Auditoría de tenant"
+  short_description: "Revisión de la configuración del tenant de Fabric y Power BI"
+policy:
+  allow_implicit_invocation: true
