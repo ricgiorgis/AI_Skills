@@ -51,7 +51,7 @@ Generado por `scripts/build_chatgpt.py` desde `catalog.json`. No se edita a mano
 | [`powershell-knowledge`](skills/powershell-knowledge/SKILL.md) | Scripts, módulos y automatización en Windows |
 | [`sql-expert`](skills/sql-expert/SKILL.md) | T-SQL: consultas, optimización, índices y procedimientos |
 
-## Desarrollo (19)
+## Desarrollo (20)
 
 | Skill | Para qué |
 |---|---|
@@ -62,6 +62,7 @@ Generado por `scripts/build_chatgpt.py` desde `catalog.json`. No se edita a mano
 | [`file-search`](skills/file-search/SKILL.md) | Búsqueda ultrarrápida de texto (ripgrep) y estructura (ast-grep) |
 | [`finishing-a-development-branch`](skills/finishing-a-development-branch/SKILL.md) | Decidir cómo integrar trabajo terminado |
 | [`improve-my-agent-setup`](skills/improve-my-agent-setup/SKILL.md) | Auditar skills, contexto, memoria, permisos y hábitos |
+| [`instrucciones-base-rik`](skills/instrucciones-base-rik/SKILL.md) | Reglas de trabajo base para cualquier tarea: idioma formal, no inventar, preguntar antes de asumir |
 | [`karpathy-guidelines`](skills/karpathy-guidelines/SKILL.md) | Reglas para evitar errores comunes de LLM al programar |
 | [`magpie`](skills/magpie/SKILL.md) | Agrupa todos tus planes de IA para que cualquier agente los use y haga failover |
 | [`minimind`](skills/minimind/SKILL.md) | Entrena un LLM de 64M desde cero en ~2 h en una GPU |
@@ -160,4 +161,4 @@ Generado por `scripts/build_chatgpt.py` desde `catalog.json`. No se edita a mano
 | [`deep-research`](skills/deep-research/SKILL.md) | Investigación multi-fuente con informe citado |
 | [`sherlock`](skills/sherlock/SKILL.md) | Busca un username en 400+ sitios (OSINT ético) |
 
-Total: 124 skills.
+Total: 125 skills.

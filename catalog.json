@@ -611,6 +611,11 @@
       "display": "Magpie",
       "short": "Agrupa todos tus planes de IA para que cualquier agente los use y haga failover"
     },
+    "instrucciones-base-rik": {
+      "category": "Desarrollo",
+      "display": "Reglas base de ejecución",
+      "short": "Reglas de trabajo base para cualquier tarea: idioma formal, no inventar, preguntar antes de asumir"
+    },
     "sherlock": {
       "category": "Investigación",
       "display": "Sherlock",

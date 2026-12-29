@@ -1,0 +1,5 @@
+interface:
+  display_name: "Reglas base de ejecución"
+  short_description: "Reglas de trabajo base para cualquier tarea: idioma formal, no inventar, preguntar antes de asumir"
+policy:
+  allow_implicit_invocation: true
